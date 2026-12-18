@@ -1,0 +1,52 @@
+name: Kokoro TTS
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic_key:
+        description: Folder name under jobs/ containing scenes.json
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TOPIC_KEY: ${{ github.event.inputs.topic_key }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install system packages
+        run: sudo apt-get update && sudo apt-get install -y espeak-ng ffmpeg
+      - name: Install Python packages
+        run: |
+          pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install kokoro soundfile numpy
+      - name: Generate narration
+        run: python scripts/tts.py "$TOPIC_KEY"
+      - name: Commit audio
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add audio
+          git commit -m "Add narration audio for $TOPIC_KEY"
+          git pull --rebase
+          git push
+      - name: Record failure
+        if: failure()
+        run: |
+          mkdir -p "audio/$TOPIC_KEY"
+          echo "TTS job failed. See the Actions run log." > "audio/$TOPIC_KEY/error.txt"
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add audio
+          git commit -m "TTS failed for $TOPIC_KEY" || true
+          git pull --rebase || true
+          git push || true
