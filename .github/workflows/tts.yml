@@ -30,7 +30,9 @@ jobs:
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install kokoro soundfile numpy
       - name: Generate narration
-        run: python scripts/tts.py "$TOPIC_KEY"
+        run: |
+          set -o pipefail
+          python scripts/tts.py "$TOPIC_KEY" 2>&1 | tee tts.log
       - name: Commit audio
         run: |
           git config user.name "github-actions"
@@ -43,7 +45,7 @@ jobs:
         if: failure()
         run: |
           mkdir -p "audio/$TOPIC_KEY"
-          echo "TTS job failed. See the Actions run log." > "audio/$TOPIC_KEY/error.txt"
+          { echo "TTS job failed. Last log lines:"; tail -n 40 tts.log; } > "audio/$TOPIC_KEY/error.txt" 2>&1 || echo "TTS job failed before producing a log." > "audio/$TOPIC_KEY/error.txt"
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
           git add audio
