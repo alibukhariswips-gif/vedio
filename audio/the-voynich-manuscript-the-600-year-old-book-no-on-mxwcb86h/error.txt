@@ -1,0 +1,41 @@
+TTS job failed. Last log lines:
+    result[entry_point.name] = entry_point.load()
+                               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/importlib/metadata/__init__.py", line 202, in load
+    module = import_module(match.group('module'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/pipeline/__init__.py", line 1, in <module>
+    from .transformer import CuratedTransformer
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/pipeline/transformer.py", line 24, in <module>
+    from ..models.listeners import ListenerStateUtils
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/models/__init__.py", line 1, in <module>
+    from .architectures import (
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/models/architectures.py", line 6, in <module>
+    from curated_transformers.models.albert import AlbertConfig, AlbertEncoder
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/__init__.py", line 3, in <module>
+    from .albert.encoder import AlbertEncoder
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/albert/__init__.py", line 1, in <module>
+    from .config import AlbertConfig, AlbertLayerConfig
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/albert/config.py", line 3, in <module>
+    from ..bert import BertConfig, BertAttentionConfig, BertEmbeddingConfig
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/bert/__init__.py", line 8, in <module>
+    from .encoder import BertEncoder
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/bert/encoder.py", line 11, in <module>
+    from ..output import PyTorchTransformerOutput
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/output.py", line 9, in <module>
+    @torch.jit.script
+     ^^^^^^^^^^^^^^^^
+AttributeError: module 'torch.jit' has no attribute 'script'. Did you mean: '_script'?
