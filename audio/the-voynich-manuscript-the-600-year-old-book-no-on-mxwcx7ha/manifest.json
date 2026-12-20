@@ -1,0 +1,66 @@
+{
+  "topic_key": "the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha",
+  "voice": "am_michael",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_01.mp3",
+      "duration_seconds": 31.55
+    },
+    {
+      "scene_number": 2,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_02.mp3",
+      "duration_seconds": 32.35
+    },
+    {
+      "scene_number": 3,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_03.mp3",
+      "duration_seconds": 31.65
+    },
+    {
+      "scene_number": 4,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_04.mp3",
+      "duration_seconds": 31.62
+    },
+    {
+      "scene_number": 5,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_05.mp3",
+      "duration_seconds": 31.52
+    },
+    {
+      "scene_number": 6,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_06.mp3",
+      "duration_seconds": 36.02
+    },
+    {
+      "scene_number": 7,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_07.mp3",
+      "duration_seconds": 32.85
+    },
+    {
+      "scene_number": 8,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_08.mp3",
+      "duration_seconds": 36.7
+    },
+    {
+      "scene_number": 9,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_09.mp3",
+      "duration_seconds": 40.75
+    },
+    {
+      "scene_number": 10,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_10.mp3",
+      "duration_seconds": 35.95
+    },
+    {
+      "scene_number": 11,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_11.mp3",
+      "duration_seconds": 40.2
+    },
+    {
+      "scene_number": 12,
+      "file": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_12.mp3",
+      "duration_seconds": 31.93
+    }
+  ]
+}
