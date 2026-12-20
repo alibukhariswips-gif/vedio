@@ -31,7 +31,7 @@ jobs:
         run: |
           set -o pipefail
           pip install --upgrade pip 2>&1 | tee -a job.log
-          pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu 2>&1 | tee -a job.log
+          pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu 2>&1 | tee -a job.log
           pip install kokoro soundfile numpy 2>&1 | tee -a job.log
           pip uninstall -y spacy-curated-transformers curated-transformers 2>&1 | tee -a job.log || true
       - name: Generate narration
