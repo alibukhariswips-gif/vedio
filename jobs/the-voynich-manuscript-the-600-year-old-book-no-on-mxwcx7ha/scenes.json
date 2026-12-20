@@ -1,0 +1,50 @@
+[
+ {
+  "scene_number": 1,
+  "narration": "Somewhere in Yale's Beinecke Rare Book and Manuscript Library sits a small, handwritten book that has defeated every expert who has ever opened it. Codebreakers, linguists, physicists, and artificial intelligence have all tried. All have failed. The manuscript is written in an undeciphered script, illustrated with plants no one can identify, and filled with diagrams no one fully understands. After six centuries, it still has no accepted translation."
+ },
+ {
+  "scene_number": 2,
+  "narration": "Carbon dating of four parchment samples, carried out at the University of Arizona in 2009, placed the calfskin between 1404 and 1438. Protein testing in 2014 confirmed it was calfskin. Multispectral analysis showed the parchment had not been written on before, ruling out the idea that it was a reused surface. The ink is iron gall, applied with a quill pen. The physical object is genuine. The words inside it remain unreadable."
+ },
+ {
+  "scene_number": 3,
+  "narration": "The manuscript's early history is murky. The clearest early record is a 1639 letter from an alchemist named Georg Baresch to Athanasius Kircher, one of Europe's best-known scholars of scripts and languages, based at the Collegio Romano. Baresch had sent Kircher copied extracts of the script, asking for help. Kircher, described in the research as one who had published a Coptic dictionary and claimed to have deciphered Egyptian hieroglyphs, could not read it either."
+ },
+ {
+  "scene_number": 4,
+  "narration": "The manuscript eventually passed through Prague, a Jesuit library in Rome, and into the hands of rare-book dealer Wilfrid Voynich in 1912. He promoted a connection to the medieval philosopher Roger Bacon, but the later radiocarbon date ruled Bacon out entirely. After Voynich's estate sold it, dealer H. P. Kraus donated it to Yale's Beinecke Library in 1969, where it is catalogued as MS 408 and remains today."
+ },
+ {
+  "scene_number": 5,
+  "narration": "The script itself is deeply strange. It runs left to right across every page. Researchers estimate a core alphabet of roughly 20 to 25 characters accounts for virtually all the text, with a few dozen rarer characters appearing only once or twice. The lettering resembles European alphabets of the late 14th and 15th centuries, but the words do not seem to make sense in any known language. Some pages contain scattered Latin script, but even those words appear distorted."
+ },
+ {
+  "scene_number": 6,
+  "narration": "World War II codebreakers brought formidable wartime experience to the problem. William Friedman organized a study group in the 1940s that transcribed the manuscript line by line onto IBM punch cards to make it machine readable. Elizebeth Friedman and British cryptanalyst John Tiltman also attempted it. Prescott Currier later applied statistical analysis. None of them found a reproducible key. The manuscript had defeated some of the most capable cryptographic minds of the twentieth century."
+ },
+ {
+  "scene_number": 7,
+  "narration": "Despite the failure to decode it, statistical analysis has revealed something remarkable. The text follows Zipf's law, the same frequency pattern found in real human languages. A University of São Paulo study in 2014 found that in 90 percent of cases, the manuscript's word systems resemble those of known books. Linguists Claire Bowern and Luke Lindemann reviewed the evidence in 2021 and concluded the statistical properties are hard to dismiss as noise."
+ },
+ {
+  "scene_number": 8,
+  "narration": "The manuscript divides into at least two statistically distinct profiles, first identified by Prescott Currier in 1976 and known as Currier A and Currier B. They appear in different sections of the book. Handwriting analyst Lisa Fagin Davis, executive director of the Medieval Academy of America, found subtle stylistic variations suggesting at least five different scribes worked on the manuscript, implying it was likely the product of a community rather than a single individual."
+ },
+ {
+  "scene_number": 9,
+  "narration": "Claimed breakthroughs have arrived regularly, and collapsed just as fast. In 2017, Nicholas Gibbs argued the manuscript was a women's health manual of Latin abbreviations. Fagin Davis noted his claim depended on a lost index with nothing to show the missing pages were one. In 2019, researcher Gerard Cheshire claimed a proto-Romance reading in about two weeks. The University of Bristol deleted its press release after specialists raised concerns. Fagin Davis said she tried to reproduce his results and found the letter substitutions forced subjective choices."
+ },
+ {
+  "scene_number": 10,
+  "narration": "In 2018, a team at the University of Alberta used algorithms to compare the text against roughly 380 to 400 languages, testing a substitution cipher hypothesis. Two of three algorithms pointed toward Hebrew. They reported over 80 percent of decoded words appeared in a Hebrew dictionary. But specialists pushed back sharply. One noted that Voynichese contains one-letter words, which Hebrew lacks. The team's own lead researcher confirmed they had not deciphered the manuscript."
+ },
+ {
+  "scene_number": 11,
+  "narration": "In October 2026, Harvard physicist Matthew Schwartz published a preprint testing 130 hypotheses across 18 languages using an AI toolkit. The result was stark. No tested reading survived. Substitution ciphers, verbose ciphers, consonant-only writing, and published decipherment attempts all failed on pages the model had never seen. The paper described a decipherment illusion: a solver hunting freely for language-like output could decode the same pages equally well into Hebrew and Arabic, which cannot both be correct."
+ },
+ {
+  "scene_number": 12,
+  "narration": "Six centuries of scrutiny have produced one firm conclusion: no proposed decipherment has been independently verified, and none works consistently across the whole manuscript. The parchment is real, the ink is period-consistent, and the text behaves like language. But what it says, in what tongue, and for what purpose, remains unknown. The Voynich Manuscript sits in its climate-controlled vault at Yale, patient and silent, still keeping every secret it was ever made to hold."
+ }
+]
