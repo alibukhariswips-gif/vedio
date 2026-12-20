@@ -23,16 +23,20 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install system packages
-        run: sudo apt-get update && sudo apt-get install -y espeak-ng ffmpeg
+        run: |
+          set -o pipefail
+          sudo apt-get update 2>&1 | tee -a job.log
+          sudo apt-get install -y espeak-ng ffmpeg 2>&1 | tee -a job.log
       - name: Install Python packages
         run: |
-          pip install --upgrade pip
-          pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install kokoro soundfile numpy
+          set -o pipefail
+          pip install --upgrade pip 2>&1 | tee -a job.log
+          pip install torch --index-url https://download.pytorch.org/whl/cpu 2>&1 | tee -a job.log
+          pip install kokoro soundfile numpy 2>&1 | tee -a job.log
       - name: Generate narration
         run: |
           set -o pipefail
-          python scripts/tts.py "$TOPIC_KEY" 2>&1 | tee tts.log
+          python scripts/tts.py "$TOPIC_KEY" 2>&1 | tee -a job.log
       - name: Commit audio
         run: |
           git config user.name "github-actions"
@@ -45,7 +49,7 @@ jobs:
         if: failure()
         run: |
           mkdir -p "audio/$TOPIC_KEY"
-          { echo "TTS job failed. Last log lines:"; tail -n 40 tts.log; } > "audio/$TOPIC_KEY/error.txt" 2>&1 || echo "TTS job failed before producing a log." > "audio/$TOPIC_KEY/error.txt"
+          { echo "TTS job failed. Last 60 log lines:"; tail -n 60 job.log 2>/dev/null || echo "no job.log"; } > "audio/$TOPIC_KEY/error.txt"
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
           git add audio
