@@ -1,0 +1,50 @@
+name: Render video
+
+on:
+  workflow_dispatch:
+    inputs:
+      render_key:
+        description: Folder under renders/ containing plan.json
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      RENDER_KEY: ${{ github.event.inputs.render_key }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          set -o pipefail
+          sudo apt-get update 2>&1 | tee -a job.log
+          sudo apt-get install -y ffmpeg fonts-dejavu-core 2>&1 | tee -a job.log
+      - name: Render video
+        run: |
+          set -o pipefail
+          python3 scripts/render.py "$RENDER_KEY" 2>&1 | tee -a job.log
+      - name: Commit result
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add "renders/$RENDER_KEY/done.json"
+          git commit -m "Render finished for $RENDER_KEY"
+          git pull --rebase
+          git push
+      - name: Record failure
+        if: failure()
+        run: |
+          mkdir -p "renders/$RENDER_KEY"
+          { echo "Render failed. Last 60 log lines:"; tail -n 60 job.log 2>/dev/null || echo "no job.log"; } > "renders/$RENDER_KEY/error.txt"
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add "renders/$RENDER_KEY/error.txt"
+          git commit -m "Render failed for $RENDER_KEY" || true
+          git pull --rebase || true
+          git push || true
