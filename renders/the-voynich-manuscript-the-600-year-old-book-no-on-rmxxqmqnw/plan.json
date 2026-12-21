@@ -1,0 +1,49 @@
+{
+ "title": "The Voynich Manuscript: The 600-Year-Old Book No One Can Read",
+ "scenes": [
+  {
+   "scene_number": 1,
+   "audio": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_01.mp3",
+   "audio_seconds": 31.55,
+   "narration": "Somewhere in Yale's Beinecke Rare Book and Manuscript Library sits a small, handwritten book that has defeated every expert who has ever opened it. Codebreakers, linguists, physicists, and artificial intelligence have all tried. All have failed. The manuscript is written in an undeciphered script, illustrated with plants no one can identify, and filled with diagrams no one fully understands. After six centuries, it still has no accepted translation.",
+   "clips": [
+    {
+     "url": "https://cdn.pixabay.com/video/2026/03/05/338470_large.mp4",
+     "duration": 8
+    },
+    {
+     "url": "https://cdn.pixabay.com/video/2024/04/14/207982_large.mp4",
+     "duration": 7
+    },
+    {
+     "url": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_large.mp4",
+     "duration": 13
+    },
+    {
+     "url": "https://cdn.pixabay.com/video/2022/06/27/122232-724743707_large.mp4",
+     "duration": 12
+    }
+   ]
+  },
+  {
+   "scene_number": 2,
+   "audio": "audio/the-voynich-manuscript-the-600-year-old-book-no-on-mxwcx7ha/scene_02.mp3",
+   "audio_seconds": 32.35,
+   "narration": "Carbon dating of four parchment samples, carried out at the University of Arizona in 2009, placed the calfskin between 1404 and 1438. Protein testing in 2014 confirmed it was calfskin. Multispectral analysis showed the parchment had not been written on before, ruling out the idea that it was a reused surface. The ink is iron gall, applied with a quill pen. The physical object is genuine. The words inside it remain unreadable.",
+   "clips": [
+    {
+     "url": "https://cdn.pixabay.com/video/2017/01/01/6973-197914400_large.mp4",
+     "duration": 7
+    },
+    {
+     "url": "https://cdn.pixabay.com/video/2024/01/20/197486-905015022_large.mp4",
+     "duration": 18
+    },
+    {
+     "url": "https://cdn.pixabay.com/video/2022/12/23/144023-784164348_large.mp4",
+     "duration": 9
+    }
+   ]
+  }
+ ]
+}
