@@ -1,0 +1,49 @@
+name: Make thumbnail
+
+on:
+  workflow_dispatch:
+    inputs:
+      thumb_key:
+        description: Folder under thumbs/ containing plan.json
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  thumb:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      THUMB_KEY: ${{ github.event.inputs.thumb_key }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          set -o pipefail
+          sudo apt-get update 2>&1 | tee -a job.log
+          sudo apt-get install -y ffmpeg fonts-dejavu-core 2>&1 | tee -a job.log
+      - name: Make thumbnail
+        run: |
+          set -o pipefail
+          python3 scripts/thumb.py "$THUMB_KEY" 2>&1 | tee -a job.log
+      - name: Commit thumbnail
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add "thumbs/$THUMB_KEY/thumbnail.jpg"
+          git commit -m "Thumbnail for $THUMB_KEY"
+          git pull --rebase
+          git push
+      - name: Record failure
+        if: failure()
+        run: |
+          mkdir -p "thumbs/$THUMB_KEY"
+          { echo "Thumbnail failed. Last 60 log lines:"; tail -n 60 job.log 2>/dev/null || echo "no job.log"; } > "thumbs/$THUMB_KEY/error.txt"
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add "thumbs/$THUMB_KEY/error.txt"
+          git commit -m "Thumbnail failed for $THUMB_KEY" || true
+          git pull --rebase || true
+          git push || true
