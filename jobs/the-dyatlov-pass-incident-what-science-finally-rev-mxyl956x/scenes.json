@@ -1,0 +1,50 @@
+[
+ {
+  "scene_number": 1,
+  "narration": "In the winter of 1959, nine experienced hikers vanished in Russia's northern Ural Mountains. When searchers finally reached their camp twenty-six days later, what they found made no sense. The tent had been cut open from the inside. Bodies were scattered across the slope. Some were nearly naked in temperatures below minus twenty-five degrees Celsius. Some had shattered ribs and crushed skulls. For sixty years, no one could explain what had happened on that frozen mountain."
+ },
+ {
+  "scene_number": 2,
+  "narration": "The group was led by twenty-three-year-old engineering student Igor Dyatlov. The ten-member expedition, mostly students from the Ural Polytechnic Institute, set out on January twenty-seventh, 1959, bound for a peak called Gora Otorten. One member turned back due to joint pain. The remaining nine pressed on. According to camera film and personal diaries found later at the scene, they made camp on February first on the slopes of Kholat Saykhl — a name meaning Dead Mountain in the local Mansi language."
+ },
+ {
+  "scene_number": 3,
+  "narration": "Search teams found the tent barely sticking out of the snow, slashed open from within. Over the following weeks and months, as snow thawed, all nine bodies were recovered across the slope. Three were found between the treeline and the tent, apparently trying to return to camp. Four more were discovered later in a ravine beneath a thick layer of snow. The Soviet investigation concluded only that a compelling natural force had caused their deaths, then closed the case after three months."
+ },
+ {
+  "scene_number": 4,
+  "narration": "For decades the case bred conspiracy theories. Witnesses reported glowing orange spheres in the sky that night. Traces of radioactivity were found on some clothing. Two victims were missing their eyes. One had no tongue. Theories ranged from secret military experiments to attacks by a Yeti. Russian authorities reopened the investigation in 2015 and concluded in 2019 that a snow avalanche was the most probable cause. But that explanation raised more questions than it answered, and few were satisfied."
+ },
+ {
+  "scene_number": 5,
+  "narration": "The avalanche theory had four serious problems. First, rescuers found no obvious signs of an avalanche or debris twenty-six days after the incident. Second, the average slope above the tent was less than thirty degrees, generally considered too mild for an avalanche. Third, if an avalanche did occur, it triggered at least nine hours after the hikers cut into the slope. Fourth, the chest and skull injuries found on some victims were simply not typical of what avalanches normally do to the human body."
+ },
+ {
+  "scene_number": 6,
+  "narration": "In 2021, Johan Gaume, head of the Snow and Avalanche Simulation Laboratory at the Swiss Federal Institute of Technology in Lausanne, and Alexander Puzrin, a researcher at the Institute for Geotechnical Engineering in Zurich, published a study in the journal Communications Earth and Environment. Using physics-based analytical models and computer simulations, they set out to address each of those four contradictions — not to prove an avalanche happened, but to test whether one was physically possible under those exact conditions."
+ },
+ {
+  "scene_number": 7,
+  "narration": "The first breakthrough was the slope itself. The visible surface measured about twenty-three degrees on average — too gentle. But the actual ground beneath the snow was irregular, built from four-to-six-metre-high steps. The buried weak layer followed this steeper terrain, sitting at roughly twenty-eight degrees. Subsequent snowfalls after the incident had smoothed and concealed this steeper geometry. And while thirty degrees is often cited as a minimum for avalanches, research shows they can occur on slopes as gentle as twenty degrees, depending on snow friction."
+ },
+ {
+  "scene_number": 8,
+  "narration": "The buried weak layer was composed of depth hoar — a granular, crystallized snow sometimes called sugar snow — which provided a slippery base that dramatically lowered the friction threshold for a slab above to slide. The hikers had also cut into the slope to create a flat surface for their tent, a standard practice at the time. That cut destabilized the snowpack. But the slope still did not fail immediately. The critical missing ingredient was what happened over the following hours: the wind."
+ },
+ {
+  "scene_number": 9,
+  "narration": "Strong katabatic winds — cold air flowing downslope under gravity — were blowing that night. A shoulder in the terrain about one hundred metres above the tent acted as a natural funnel, channelling wind-transported snow directly onto the slope above the camp. The researchers calculated a wind deposition flux consistent with average wind speeds of two to twelve metres per second, in agreement with data from nearby weather stations. Russian climate scientist Professor Galina Pigoltsina later estimated winds of nine to twelve metres per second over the tent that night."
+ },
+ {
+  "scene_number": 10,
+  "narration": "As snow accumulated above the tent through the night, shear stress in the weak layer grew until cohesion finally gave way. The models showed this process required between seven-and-a-half and thirteen-and-a-half hours — matching the forensic estimate of when the hikers died. The slab that released was small, roughly five metres long. It reached a speed of about two metres per second on impact. It did not travel far, which is exactly why rescuers found no obvious avalanche debris twenty-six days later."
+ },
+ {
+  "scene_number": 11,
+  "narration": "To model the injuries, the researchers used crash-test data from General Motors experiments conducted in the nineteen-seventies, in which cadavers were struck at measured speeds and forces. The hikers had placed their bedding on their skis, creating an unusually rigid sleeping surface. The simulation showed that a snow block of typical density striking a person lying on a rigid base could produce thorax deformations of twenty-eight to thirty-four percent — classified as moderate to severe non-fatal injuries under the Abbreviated Injury Scale, matching the autopsy findings precisely."
+ },
+ {
+  "scene_number": 12,
+  "narration": "In January 2022, exactly sixty-three years after the Dyatlov group was last seen alive, two mountain guides reached the area and observed traces of two fresh slab avalanches on an eastern slope less than three kilometres from the original tent site — in conditions similar to those on the night of February first, 1959. One avalanche was nearly invisible within an hour, buried by wind-driven snow. The region, it turned out, is classified as an avalanche risk zone. The mountain had been telling the truth all along."
+ }
+]
