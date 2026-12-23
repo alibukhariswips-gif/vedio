@@ -149,7 +149,7 @@ with open(f"{work}/final_list.txt", "w") as fh:
     fh.write("\n".join(f"file '{os.path.abspath(p)}'" for p in parts))
 nomusic = f"{out_dir}/final_nomusic.mp4"
 run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{work}/final_list.txt",
-     "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p"]
+     "-c:v", "libx264", "-preset", "veryfast", "-crf", "27", "-maxrate", "1500k", "-bufsize", "3000k", "-pix_fmt", "yuv420p"]
     + AENC + ["-movflags", "+faststart", nomusic])
 
 final = f"{out_dir}/final.mp4"
